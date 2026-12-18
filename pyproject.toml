@@ -1,0 +1,21 @@
+[project]
+name = "eu-compliance-ai-advisor"
+version = "0.2.0"
+description = "On-premise Multi-Agent RAG Advisory System for EU AI Act and GDPR compliance."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "S"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105", "S106"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

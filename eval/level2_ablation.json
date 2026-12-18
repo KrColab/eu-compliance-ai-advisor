@@ -1,0 +1,32 @@
+[
+    {
+        "variant": "Plný systém",
+        "faithfulness": 1.0,
+        "relevance": 0.33,
+        "sample_size": 3
+    },
+    {
+        "variant": "– bez rerankera",
+        "faithfulness": 0.87,
+        "relevance": 0.93,
+        "sample_size": 3
+    },
+    {
+        "variant": "– bez hybridu (dense)",
+        "faithfulness": 1.0,
+        "relevance": 0.67,
+        "sample_size": 3
+    },
+    {
+        "variant": "– bez kritika",
+        "faithfulness": 1.0,
+        "relevance": 0.33,
+        "sample_size": 3
+    },
+    {
+        "variant": "– bez štruktúr. výstupu",
+        "faithfulness": 0.67,
+        "relevance": 0.33,
+        "sample_size": 3
+    }
+]
